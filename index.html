@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══════════════════════════════════════════════════
+       SEO — Update suburb, season and year when reusing
+       ═══════════════════════════════════════════════════ -->
+  <title>Ambarvale Property Market Report Autumn 2026 | Harcourts The Property People Campbelltown</title>
+  <meta name="description" content="Ambarvale, NSW 2560 — Autumn 2026 suburb property report. Median sale price $972,500, homes selling in 27 days, +6.7% annual growth. Expert analysis by Tom Spiljar, Harcourts The Property People, Campbelltown.">
+  <meta name="keywords" content="Ambarvale real estate, Ambarvale property market 2026, Ambarvale NSW 2560, houses for sale Ambarvale, Ambarvale median house price, Campbelltown real estate agent, Harcourts The Property People, Tom Spiljar, Macarthur property market, Campbelltown suburb report">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Tom Spiljar — Harcourts The Property People">
+  <link rel="canonical" href="https://propertypeople.net.au/suburb-reports/ambarvale">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ambarvale Suburb Report — Autumn 2026 | Harcourts The Property People">
+  <meta property="og:description" content="Median $972,500 · 22 sales · 27 days on market · +6.7% annual growth. Your definitive Ambarvale property market update.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://propertypeople.net.au/suburb-reports/ambarvale">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Harcourts The Property People",
+        "description": "Leading real estate agency serving Ambarvale, Campbelltown and the greater Macarthur region of South West Sydney.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Shop 94, 18-22 Broughton Street",
+          "addressLocality": "Campbelltown",
+          "addressRegion": "NSW",
+          "postalCode": "2560",
+          "addressCountry": "AU"
+        },
+        "telephone": "+61246287444",
+        "email": "campbelltown@propertypeople.net.au",
+        "url": "https://propertypeople.net.au",
+        "areaServed": ["Ambarvale", "Campbelltown", "Macarthur", "Camden", "Wollondilly"]
+      },
+      {
+        "@type": "Article",
+        "headline": "Ambarvale Property Market Report — Autumn 2026",
+        "description": "Quarterly suburb report for Ambarvale NSW 2560. Covers house sales results, rental market data, median prices and property trends for Autumn 2026.",
+        "author": {
+          "@type": "Person",
+          "name": "Tom Spiljar",
+          "jobTitle": "Licensed Real Estate Agent",
+          "telephone": "0412 419 685",
+          "email": "toms@propertypeople.net.au"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Harcourts The Property People",
+          "url": "https://propertypeople.net.au"
+        },
+        "datePublished": "2026-02-26",
+        "dateModified": "2026-02-26",
+        "keywords": "Ambarvale, real estate, property market, median house price, Campbelltown, NSW 2560, suburb report",
+        "about": {
+          "@type": "Place",
+          "name": "Ambarvale",
+          "geo": { "@type": "GeoCoordinates", "latitude": "-34.0735", "longitude": "150.8256" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ambarvale",
+            "addressRegion": "NSW",
+            "postalCode": "2560",
+            "addressCountry": "AU"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://propertypeople.net.au" },
+          { "@type": "ListItem", "position": 2, "name": "Suburb Reports", "item": "https://propertypeople.net.au/suburb-reports" },
+          { "@type": "ListItem", "position": 3, "name": "Ambarvale", "item": "https://propertypeople.net.au/suburb-reports/ambarvale" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts: Source Sans 3 (matches site's Source Sans Pro) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* ════════════════════════════════════════════════════
+       DESIGN TOKENS — Harcourts The Property People brand
+       ════════════════════════════════════════════════════ */
+    :root {
+      --navy:       #001f49;
+      --navy-mid:   #002461;
+      --blue:       #3ebef7;
+      --blue-dark:  #00ade6;
+      --blue-light: #e6f6fd;
+      --white:      #ffffff;
+      --grey-bg:    #f5f5f5;
+      --grey-light: #ececec;
+      --border:     #dde3e9;
+      --text:       #111111;
+      --text-muted: #656565;
+      --font:       'Source Sans 3', -apple-system, sans-serif;
+      --radius:     6px;
+      --radius-lg:  12px;
+      --shadow:     0 2px 16px rgba(0,31,73,0.08);
+      --shadow-lg:  0 8px 40px rgba(0,31,73,0.14);
+      --max-w:      1100px;
+    }
+
+    /* ════════════════════════════════════════════════════
+       RESET & BASE
+       ════════════════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--font); color: var(--text); background: var(--white); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--blue-dark); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ════════════════════════════════════════════════════
+       LAYOUT
+       ════════════════════════════════════════════════════ */
+    .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .section { padding: 72px 24px; }
+    .section--grey { background: var(--grey-bg); }
+    .section--navy { background: var(--navy); color: var(--white); }
+    .section--blue { background: var(--blue); color: var(--white); }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+    @media (max-width: 960px) {
+      .grid-2 { grid-template-columns: 1fr; gap: 32px; }
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+      .grid-4 { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .section { padding: 48px 16px; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       TYPOGRAPHY
+       ════════════════════════════════════════════════════ */
+    .eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--blue-dark);
+      display: block; margin-bottom: 10px;
+    }
+    .section--navy .eyebrow { color: var(--blue); }
+    .section--blue .eyebrow { color: rgba(255,255,255,0.8); }
+
+    h1 { font-size: clamp(36px, 5.5vw, 60px); font-weight: 900; line-height: 1.05; color: var(--navy); letter-spacing: -0.02em; }
+    h2 { font-size: clamp(26px, 3.5vw, 38px); font-weight: 700; line-height: 1.15; color: var(--navy); letter-spacing: -0.01em; }
+    h3 { font-size: 20px; font-weight: 700; color: var(--navy); }
+
+    .section--navy h2, .section--navy h3 { color: var(--white); }
+    .section--blue h2, .section--blue h3 { color: var(--white); }
+
+    .lead {
+      font-size: 18px; font-weight: 300; line-height: 1.75;
+      color: var(--blue-dark); max-width: 680px;
+    }
+    p { color: var(--text-muted); line-height: 1.75; }
+    .section--navy p { color: rgba(255,255,255,0.75); }
+
+    .section-head { margin-bottom: 44px; }
+    .section-head p { margin-top: 12px; max-width: 600px; }
+    .accent { color: var(--blue); }
+    .data-source { font-size: 11px; color: var(--text-muted); margin-top: 14px; font-style: italic; }
+
+    /* ════════════════════════════════════════════════════
+       TOPBAR
+       ════════════════════════════════════════════════════ */
+    .topbar {
+      background: var(--navy); padding: 8px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: rgba(255,255,255,0.7);
+      flex-wrap: wrap; gap: 8px;
+    }
+    .topbar a { color: rgba(255,255,255,0.8); }
+    .topbar a:hover { color: white; text-decoration: none; }
+
+    /* ════════════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════════════ */
+    .nav-bar {
+      background: white; padding: 0 24px;
+      border-bottom: 3px solid var(--blue);
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,31,73,0.1);
+    }
+    .nav-inner {
+      max-width: var(--max-w); margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      height: 68px;
+    }
+    .nav-logo { display: flex; align-items: center; gap: 14px; }
+    .nav-logo-mark {
+      background: var(--navy); color: white;
+      width: 42px; height: 42px; border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 900; letter-spacing: -0.05em;
+      font-family: serif;
+      flex-shrink: 0;
+    }
+    .nav-logo-text { display: flex; flex-direction: column; }
+    .nav-logo-brand { font-size: 16px; font-weight: 700; color: var(--navy); line-height: 1.2; }
+    .nav-logo-brand span { color: var(--blue-dark); }
+    .nav-logo-sub { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+    .nav-actions { display: flex; gap: 12px; align-items: center; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 20px; border-radius: var(--radius);
+      font-size: 13px; font-weight: 700; letter-spacing: 0.04em;
+      text-transform: uppercase; cursor: pointer;
+      transition: all 0.18s ease; border: 2px solid transparent;
+      font-family: var(--font); text-decoration: none;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn-primary { background: var(--navy); color: white; border-color: var(--navy); }
+    .btn-primary:hover { background: #002d6b; border-color: #002d6b; }
+    .btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: white; }
+    .btn-blue { background: var(--blue); color: var(--navy); border-color: var(--blue); font-weight: 800; }
+    .btn-blue:hover { background: var(--blue-dark); border-color: var(--blue-dark); color: white; }
+    .btn-white { background: white; color: var(--navy); border-color: white; }
+    .btn-white:hover { background: transparent; color: white; }
+    .btn-lg { padding: 13px 28px; font-size: 14px; }
+
+    @media (max-width: 600px) {
+      .nav-actions .btn-outline { display: none; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       BREADCRUMB
+       ════════════════════════════════════════════════════ */
+    .breadcrumb {
+      display: flex; gap: 6px; align-items: center;
+      font-size: 12px; color: rgba(255,255,255,0.6); margin-bottom: 18px; flex-wrap: wrap;
+    }
+    .breadcrumb a { color: rgba(255,255,255,0.65); }
+    .breadcrumb a:hover { color: white; text-decoration: none; }
+    .breadcrumb-sep { opacity: 0.45; }
+    .breadcrumb span:last-child { color: var(--blue); }
+
+    /* ════════════════════════════════════════════════════
+       HERO
+       ════════════════════════════════════════════════════ */
+    .hero {
+      background: linear-gradient(150deg, #001230 0%, var(--navy) 45%, #002a5e 100%);
+      padding: 64px 24px 72px; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: -30%; right: -8%;
+      width: 520px; height: 520px;
+      background: radial-gradient(circle, rgba(62,190,247,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: ''; position: absolute; bottom: -20%; left: -5%;
+      width: 360px; height: 360px;
+      background: radial-gradient(circle, rgba(62,190,247,0.07) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: var(--max-w); margin: 0 auto; position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1fr 220px; gap: 48px; align-items: end;
+    }
+    .hero-season-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(62,190,247,0.18); border: 1px solid rgba(62,190,247,0.35);
+      color: var(--blue); padding: 5px 14px; border-radius: 100px;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; margin-bottom: 18px;
+    }
+    .hero-season-badge::before {
+      content: ''; width: 6px; height: 6px;
+      background: var(--blue); border-radius: 50%;
+    }
+    .hero h1 { color: white; margin-bottom: 6px; }
+    .hero h1 .suburb { display: block; }
+    .hero h1 .report-sub {
+      display: block; font-size: 0.52em; color: var(--blue); font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase; margin-top: 8px;
+    }
+    .hero-meta {
+      display: flex; gap: 20px; margin-top: 24px; flex-wrap: wrap;
+    }
+    .hero-meta-item {
+      display: flex; align-items: center; gap: 7px;
+      color: rgba(255,255,255,0.65); font-size: 13px;
+    }
+    .hero-meta-icon { color: var(--blue); opacity: 0.9; flex-shrink: 0; }
+    .season-card {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: var(--radius-lg); padding: 24px 20px; text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    .season-card-label {
+      font-size: 10px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--blue); margin-bottom: 6px;
+    }
+    .season-card-name {
+      font-size: 30px; font-weight: 900; color: white; line-height: 1;
+    }
+    .season-card-year {
+      font-size: 14px; color: rgba(255,255,255,0.5); margin-top: 6px;
+    }
+    .season-card-divider {
+      height: 1px; background: rgba(255,255,255,0.15); margin: 14px 0;
+    }
+    .season-card-agent { font-size: 12px; color: rgba(255,255,255,0.55); }
+    .season-card-agent strong { color: rgba(255,255,255,0.85); font-weight: 600; display: block; font-size: 13px; }
+
+    @media (max-width: 720px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 28px; }
+      .season-card { display: none; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       STATS BAR
+       ════════════════════════════════════════════════════ */
+    .stats-bar {
+      background: var(--blue); overflow: hidden;
+    }
+    .stats-bar-grid {
+      max-width: var(--max-w); margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-left: 1px solid rgba(255,255,255,0.25);
+    }
+    .sbar-item {
+      padding: 24px 22px; border-right: 1px solid rgba(255,255,255,0.25);
+      color: white;
+    }
+    .sbar-label {
+      font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; opacity: 0.75; margin-bottom: 6px;
+    }
+    .sbar-value {
+      font-size: clamp(22px, 3vw, 34px); font-weight: 900;
+      line-height: 1; letter-spacing: -0.025em;
+    }
+    .sbar-sub { font-size: 11px; opacity: 0.65; margin-top: 4px; }
+
+    @media (max-width: 700px) { .stats-bar-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 400px) { .stats-bar-grid { grid-template-columns: 1fr; } }
+
+    /* ════════════════════════════════════════════════════
+       ABOUT SUBURB
+       ════════════════════════════════════════════════════ */
+    .facts-card {
+      background: var(--navy); border-radius: var(--radius-lg);
+      padding: 32px; color: white;
+    }
+    .facts-card h3 { color: white; margin-bottom: 20px; font-size: 16px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .fact-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: 14px;
+    }
+    .fact-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .fact-key { color: rgba(255,255,255,0.6); }
+    .fact-val { color: var(--blue); font-weight: 700; font-size: 15px; }
+    .suburb-desc p { margin-bottom: 16px; }
+    .suburb-desc p:last-child { margin-bottom: 0; }
+    .amenity-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .tag {
+      background: var(--blue-light); color: var(--navy);
+      padding: 5px 12px; border-radius: 100px;
+      font-size: 12px; font-weight: 600;
+    }
+
+    /* ════════════════════════════════════════════════════
+       QUARTERLY UPDATE BAND
+       ════════════════════════════════════════════════════ */
+    .quarterly-band {
+      background: var(--navy); padding: 16px 24px;
+      display: flex; align-items: center; justify-content: center;
+      gap: 16px; flex-wrap: wrap;
+    }
+    .quarterly-band-text {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: rgba(255,255,255,0.6);
+    }
+    .quarterly-pill {
+      background: var(--blue); color: var(--navy);
+      padding: 4px 14px; border-radius: 100px;
+      font-size: 13px; font-weight: 800; letter-spacing: 0.02em;
+    }
+    .quarterly-band-divider { width: 1px; height: 20px; background: rgba(255,255,255,0.2); }
+    @media (max-width: 500px) { .quarterly-band-divider { display: none; } }
+
+    /* ════════════════════════════════════════════════════
+       AGENT COMMENTARY
+       ════════════════════════════════════════════════════ */
+    .commentary-card {
+      background: var(--grey-bg); border-left: 4px solid var(--blue);
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+      padding: 32px 36px;
+    }
+    .commentary-lead {
+      font-size: 19px; font-weight: 300; color: var(--blue-dark);
+      line-height: 1.7; font-style: italic; margin-bottom: 20px;
+    }
+    .commentary-body p { margin-bottom: 14px; font-size: 15px; line-height: 1.75; color: var(--text-muted); }
+    .commentary-body p:last-child { margin-bottom: 0; }
+    .commentary-sign {
+      margin-top: 20px; padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px; color: var(--text-muted);
+    }
+    .commentary-sign strong { color: var(--navy); font-size: 16px; display: block; }
+
+    .agent-card {
+      background: white; border-radius: var(--radius-lg);
+      padding: 28px 24px; box-shadow: var(--shadow);
+      text-align: center;
+      position: sticky; top: 82px;
+    }
+    .agent-avatar {
+      width: 100px; height: 100px; border-radius: 50%;
+      background: var(--blue-light); margin: 0 auto 14px;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; border: 3px solid var(--blue);
+      font-size: 36px; color: var(--navy);
+    }
+    .agent-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .agent-name { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+    .agent-title { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+    .agent-office {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--blue-dark); margin-bottom: 16px;
+    }
+    .agent-contact { display: flex; flex-direction: column; gap: 10px; }
+    .agent-contact-row {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 14px; text-align: left;
+    }
+    .agent-contact-icon {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: var(--blue-light); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0; color: var(--navy); font-size: 14px;
+    }
+    .agent-contact-row a { color: var(--navy); font-weight: 600; }
+    .agent-card .btn { width: 100%; justify-content: center; margin-top: 16px; }
+
+    /* ════════════════════════════════════════════════════
+       SALES STAT CARDS
+       ════════════════════════════════════════════════════ */
+    .stat-card {
+      background: white; border-radius: var(--radius-lg);
+      padding: 24px 20px; box-shadow: var(--shadow);
+      text-align: center; border-top: 3px solid var(--blue);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .stat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .stat-card.navy { background: var(--navy); border-top-color: var(--blue); }
+    .stat-card-label {
+      font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px;
+    }
+    .stat-card.navy .stat-card-label { color: rgba(255,255,255,0.55); }
+    .stat-card-value {
+      font-size: clamp(26px, 4vw, 42px); font-weight: 900;
+      color: var(--blue-dark); line-height: 1; letter-spacing: -0.025em;
+    }
+    .stat-card.navy .stat-card-value { color: var(--blue); }
+    .stat-card-sub { font-size: 12px; color: var(--text-muted); margin-top: 7px; }
+    .stat-card.navy .stat-card-sub { color: rgba(255,255,255,0.5); }
+
+    /* ════════════════════════════════════════════════════
+       CHART
+       ════════════════════════════════════════════════════ */
+    .chart-wrap {
+      background: white; border-radius: var(--radius-lg);
+      padding: 28px; box-shadow: var(--shadow);
+    }
+    .chart-header {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      margin-bottom: 20px; flex-wrap: wrap; gap: 12px;
+    }
+    .chart-legend { display: flex; gap: 16px; flex-wrap: wrap; }
+    .legend-item { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text-muted); }
+    .legend-dot { width: 12px; height: 4px; border-radius: 2px; }
+
+    /* ════════════════════════════════════════════════════
+       PROPERTY CARDS
+       ════════════════════════════════════════════════════ */
+    .prop-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    @media (max-width: 900px) { .prop-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) { .prop-grid { grid-template-columns: 1fr; } }
+
+    .prop-card {
+      background: white; border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .prop-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .prop-img {
+      height: 170px; position: relative;
+      background: linear-gradient(135deg, #ddeef9 0%, #c5e2f5 100%);
+      display: flex; align-items: center; justify-content: center;
+      color: #a0c8e4; font-size: 36px;
+    }
+    .prop-badge {
+      position: absolute; top: 10px; left: 10px;
+      padding: 5px 12px; border-radius: 100px;
+      font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; color: white;
+    }
+    .prop-badge.sold { background: var(--blue-dark); }
+    .prop-badge.leased { background: var(--navy); }
+    .prop-body { padding: 14px 16px 16px; }
+    .prop-addr { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+    .prop-price { font-size: 20px; font-weight: 900; color: var(--blue-dark); letter-spacing: -0.02em; margin-bottom: 10px; }
+    .prop-features { display: flex; gap: 10px; flex-wrap: wrap; }
+    .prop-feat { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--text-muted); }
+
+    /* ════════════════════════════════════════════════════
+       RENTAL SECTION
+       ════════════════════════════════════════════════════ */
+    .rent-panel {
+      background: var(--navy); border-radius: var(--radius-lg);
+      padding: 32px; color: white;
+    }
+    .rent-panel h3 { color: white; margin-bottom: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .rent-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .rent-row:last-of-type { border-bottom: none; }
+    .rent-type { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.65); }
+    .rent-amount { font-size: 28px; font-weight: 900; color: var(--blue); letter-spacing: -0.02em; }
+    .yield-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px;
+    }
+    .yield-box {
+      background: rgba(255,255,255,0.07); border-radius: var(--radius);
+      padding: 16px; text-align: center;
+    }
+    .yield-val { font-size: 30px; font-weight: 900; color: var(--blue); letter-spacing: -0.02em; }
+    .yield-lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 4px; }
+
+    .rental-table-wrap {
+      background: white; border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead th {
+      background: var(--navy); color: rgba(255,255,255,0.65);
+      padding: 11px 14px; text-align: left;
+      font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    tbody td { padding: 13px 14px; border-bottom: 1px solid var(--border); color: var(--text-muted); vertical-align: middle; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: var(--blue-light); }
+    .t-addr { font-weight: 700; color: var(--navy); font-size: 13px; }
+    .t-price { font-weight: 700; color: var(--blue-dark); font-family: var(--font); }
+    @media (max-width: 640px) {
+      .table-scroll { overflow-x: auto; }
+      table { min-width: 540px; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       CTA SECTION
+       ════════════════════════════════════════════════════ */
+    .cta-section {
+      background: var(--navy); padding: 72px 24px; position: relative; overflow: hidden;
+    }
+    .cta-section::before {
+      content: ''; position: absolute; top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(62,190,247,0.18) 0%, transparent 60%);
+    }
+    .cta-inner {
+      max-width: var(--max-w); margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 280px; gap: 56px; align-items: center;
+      position: relative; z-index: 1;
+    }
+    .cta-list { list-style: none; margin: 16px 0 28px; display: flex; flex-direction: column; gap: 10px; }
+    .cta-list li { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.8); font-size: 15px; }
+    .cta-list li::before { content: '→'; color: var(--blue); font-weight: 800; flex-shrink: 0; }
+    .cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .cta-contact-card {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius-lg); padding: 28px 24px; text-align: center;
+    }
+    .cta-name { font-size: 19px; font-weight: 700; color: white; margin-bottom: 2px; }
+    .cta-role { font-size: 12px; color: var(--blue); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 18px; }
+    .cta-contact-item { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; margin-bottom: 10px; color: rgba(255,255,255,0.75); }
+    .cta-contact-item a { color: rgba(255,255,255,0.85); font-weight: 600; }
+    .cta-contact-item a:hover { color: white; text-decoration: none; }
+    .cta-contact-card .btn { width: 100%; justify-content: center; margin-top: 16px; }
+
+    @media (max-width: 720px) {
+      .cta-inner { grid-template-columns: 1fr; }
+      .cta-contact-card { max-width: 320px; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════ */
+    footer {
+      background: #001230; padding: 48px 24px 20px;
+      color: rgba(255,255,255,0.55);
+    }
+    .footer-inner { max-width: var(--max-w); margin: 0 auto; }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px; padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 24px;
+    }
+    .footer-logo-name { font-size: 16px; font-weight: 700; color: white; margin-bottom: 4px; }
+    .footer-logo-name span { color: var(--blue); }
+    .footer-tagline { font-size: 11px; color: rgba(255,255,255,0.4); margin-bottom: 12px; }
+    .footer-addr { font-size: 12px; line-height: 1.8; }
+    .footer-col-head { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 12px; }
+    .footer-col a { display: block; color: rgba(255,255,255,0.6); font-size: 13px; margin-bottom: 7px; }
+    .footer-col a:hover { color: white; text-decoration: none; }
+    .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 11px; }
+    .footer-disclaimer { max-width: 640px; line-height: 1.7; }
+
+    @media (max-width: 700px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+
+    /* ════════════════════════════════════════════════════
+       PRINT
+       ════════════════════════════════════════════════════ */
+    @media print {
+      .topbar, .nav-bar, .quarterly-band, .cta-section, footer { display: none; }
+      .section { padding: 32px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ██████╗  █████╗ ████████╗ █████╗
+     ██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗
+     ██║  ██║███████║   ██║   ███████║
+     ██║  ██║██╔══██║   ██║   ██╔══██║
+     ██████╔╝██║  ██║   ██║   ██║  ██║
+     ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
+
+     ┌─────────────────────────────────────────────────────────┐
+     │  QUARTERLY UPDATE — Edit this object each quarter.      │
+     │  Static suburb info lives further down in the HTML.     │
+     └─────────────────────────────────────────────────────────┘
+══════════════════════════════════════════════════════════════ -->
+<script>
+const REPORT = {
+  // ── SEASON ───────────────────────────────────────────────────
+  season:      "Autumn",
+  year:        "2026",
+  period:      "October 2025 – January 2026",
+  periodShort: "Oct 2025 – Jan 2026",
+  dataSource:  "Pricefinder 1 October 2025 to 20 January 2026",
+  publishDate: "February 2026",
+
+  // ── AGENT COMMENTARY ─────────────────────────────────────────
+  summaryLead:
+    "The Ambarvale property market showed strong and steady performance throughout 2025, " +
+    "supported by consistent buyer demand and solid sales activity. By the end of the year, " +
+    "68 houses had sold across the suburb.",
+  summaryBody: [
+    "While this was 14% fewer sales than in 2024, prices continued to rise, with the median " +
+    "house price increasing by 6.7% year-on-year to $923,000.",
+
+    "Momentum has carried into recent months. Over the four-month period from October 2025 " +
+    "to January 2026, the median sale price rose to $972,500, with homes taking an average of " +
+    "just 27 days to sell — a clear sign that well-priced properties are still attracting strong interest.",
+
+    "Rental demand also remains extremely high across the Campbelltown, Camden and Wollondilly " +
+    "regions. In Ambarvale, three-bedroom homes are currently achieving a median weekly rent of $600, " +
+    "with very low vacancy placing continued upward pressure on rents.",
+
+    "As we move into Autumn and with the possibility of another interest rate movement, we expect " +
+    "sale prices to remain strong — however growth is likely to stabilise in the months ahead. " +
+    "If you're considering selling, investing, or would simply like a tailored assessment of your " +
+    "property, I'd be more than happy to help."
+  ],
+
+  // ── SALES STATS ──────────────────────────────────────────────
+  sales: {
+    sold:         22,
+    low:          "$488,000",
+    high:         "$1,190,000",
+    median:       "$972,500",
+    dom:          27,
+    annualGrowth: "+6.7%",
+    annualSales:  68,
+    annualMedian: "$923,000",
+    growthPeriod: "2024 to 2025"
+  },
+
+  // ── RECENT SALES ─────────────────────────────────────────────
+  recentSales: [
+    { address: "20 Crispsparkle Drive",  price: "$920,000",    beds: 3, baths: 1, cars: 2, land: "616m²" },
+    { address: "7 Merdle Place",          price: "$1,166,500",  beds: 3, baths: 1, cars: 3, land: "721m²" },
+    { address: "16 Tipping Place",        price: "$990,000",    beds: 4, baths: 2, cars: 3, land: "828m²" },
+    { address: "3/8 Wickfield Circuit",   price: "$749,500",    beds: 2, baths: 1, cars: 1, land: null   },
+    { address: "10 Dawkins Place",        price: "$1,020,000",  beds: 3, baths: 1, cars: 2, land: "707m²" },
+    { address: "19 Estella Place",        price: "$980,000",    beds: 4, baths: 2, cars: 2, land: "738m²" },
+    { address: "29 Tremlow Crescent",     price: "$940,000",    beds: 3, baths: 1, cars: 1, land: "563m²" },
+    { address: "38 Twingleton Avenue",    price: "$1,000,000",  beds: 4, baths: 2, cars: 1, land: "649m²" },
+    { address: "41 Lillyvicks Crescent",  price: "$915,000",    beds: 3, baths: 1, cars: 1, land: "601m²" }
+  ],
+
+  // ── RENTAL STATS ─────────────────────────────────────────────
+  rental: {
+    twobed:       "$480",
+    threebed:     "$600",
+    fourbed:      "$700",
+    rentalYield:  "3.4%",
+    vacancyRate:  "2.3%",
+    asAt:         "January 2026"
+  },
+
+  // ── RECENT LEASES ────────────────────────────────────────────
+  recentLeases: [
+    { address: "19 Tremlow Crescent",   beds: 3, baths: 1, cars: 1, land: "557m²", rent: "$580 pw" },
+    { address: "2A Nancy Place",         beds: 2, baths: 1, cars: 1, land: "672m²", rent: "$480 pw" },
+    { address: "24A Grimwig Crescent",   beds: 2, baths: 1, cars: 1, land: "648m²", rent: "$480 pw" },
+    { address: "10 Dickens Road",        beds: 3, baths: 2, cars: 2, land: "589m²", rent: "$650 pw" },
+    { address: "5 Wegg Place",           beds: 5, baths: 2, cars: 2, land: "844m²", rent: "$800 pw" },
+    { address: "14 Trotwood Avenue",     beds: 3, baths: 1, cars: 3, land: "603m²", rent: "$630 pw" },
+    { address: "15 Darnay Place",        beds: 3, baths: 1, cars: 2, land: "622m²", rent: "$620 pw" },
+    { address: "34A Boythorn Avenue",    beds: 2, baths: 1, cars: 1, land: "608m²", rent: "$610 pw" }
+  ]
+};
+
+// ── HISTORICAL SALES DATA — Add one row per year at year-end ─────────────
+// Years 2019–2024 are approximate values derived from the Pricefinder chart.
+const HISTORY = [
+  { year: 2015, sales: 102, median: 558250 },
+  { year: 2016, sales: 93,  median: 595000 },
+  { year: 2017, sales: 87,  median: 645000 },
+  { year: 2018, sales: 72,  median: 663000 },
+  { year: 2019, sales: 65,  median: 692000 },
+  { year: 2020, sales: 82,  median: 752000 },
+  { year: 2021, sales: 125, median: 855000 },
+  { year: 2022, sales: 103, median: 910000 },
+  { year: 2023, sales: 55,  median: 866000 },
+  { year: 2024, sales: 79,  median: 865000 },
+  { year: 2025, sales: 68,  median: 923000 }
+];
+</script>
+<!-- ═══════════════════════════════════════════════════════════
+     END QUARTERLY DATA
+══════════════════════════════════════════════════════════════ -->
+
+
+<!-- ══════════════════════════════ TOP BAR ══════════════════════════════ -->
+<div class="topbar">
+  <div>Harcourts The Property People · Shop 94, 18–22 Broughton St, Campbelltown NSW 2560</div>
+  <div>
+    <a href="tel:+61246287444">(02) 4628 7444</a> &nbsp;·&nbsp;
+    <a href="mailto:campbelltown@propertypeople.net.au">campbelltown@propertypeople.net.au</a>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ NAV ══════════════════════════════════ -->
+<nav class="nav-bar" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="nav-logo" href="https://propertypeople.net.au" aria-label="Harcourts The Property People — Home">
+      <div class="nav-logo-mark" aria-hidden="true">H</div>
+      <div class="nav-logo-text">
+        <div class="nav-logo-brand">Harcourts <span>The Property People</span></div>
+        <div class="nav-logo-sub">Campbelltown · Macarthur Region</div>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <a href="https://propertypeople.net.au/sell/appraisal/" class="btn btn-outline">Free Appraisal</a>
+      <a href="tel:0412419685" class="btn btn-primary">📞 0412 419 685</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════ HERO ══════════════════════════════════ -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+          <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="https://propertypeople.net.au" itemprop="item"><span itemprop="name">Home</span></a>
+            <meta itemprop="position" content="1">
+          </li>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="https://propertypeople.net.au/suburb-reports" itemprop="item"><span itemprop="name">Suburb Reports</span></a>
+            <meta itemprop="position" content="2">
+          </li>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <span itemprop="name">Ambarvale</span>
+            <meta itemprop="position" content="3">
+          </li>
+        </ol>
+      </nav>
+
+      <div class="hero-season-badge" id="hero-badge">Loading…</div>
+
+      <h1>
+        <span class="suburb">Ambarvale</span>
+        <span class="report-sub">Suburb Report</span>
+      </h1>
+
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <svg class="hero-meta-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Campbelltown, NSW 2560
+        </div>
+        <div class="hero-meta-item">
+          <svg class="hero-meta-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span id="hero-period">Loading…</span>
+        </div>
+        <div class="hero-meta-item">
+          <svg class="hero-meta-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Report by Tom Spiljar
+        </div>
+      </div>
+    </div>
+
+    <div class="season-card" aria-hidden="true">
+      <div class="season-card-label">Market Report</div>
+      <div class="season-card-name" id="season-name">–</div>
+      <div class="season-card-year" id="season-year">–</div>
+      <div class="season-card-divider"></div>
+      <div class="season-card-agent">
+        <strong>Tom Spiljar</strong>
+        Harcourts The Property People
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════ STATS BAR ════════════════════════════ -->
+<div class="stats-bar" role="region" aria-label="Key market statistics">
+  <div class="stats-bar-grid">
+    <div class="sbar-item">
+      <div class="sbar-label">Median Sale Price</div>
+      <div class="sbar-value" id="sb-median">–</div>
+      <div class="sbar-sub" id="sb-period">–</div>
+    </div>
+    <div class="sbar-item">
+      <div class="sbar-label">Properties Sold</div>
+      <div class="sbar-value" id="sb-sold">–</div>
+      <div class="sbar-sub" id="sb-period2">–</div>
+    </div>
+    <div class="sbar-item">
+      <div class="sbar-label">Days on Market</div>
+      <div class="sbar-value" id="sb-dom">–</div>
+      <div class="sbar-sub">Average, current</div>
+    </div>
+    <div class="sbar-item">
+      <div class="sbar-label">Annual Growth</div>
+      <div class="sbar-value" id="sb-growth">–</div>
+      <div class="sbar-sub" id="sb-growth-period">–</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════ ABOUT SUBURB ═════════════════════════ -->
+<!-- STATIC — Update only when suburb demographics/info meaningfully changes -->
+<section class="section" id="about" aria-labelledby="about-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Ambarvale, NSW 2560</span>
+      <h2 id="about-heading">About <span class="accent">Ambarvale</span></h2>
+      <p class="lead">A well-established residential suburb in the heart of the Macarthur region, offering generous blocks, excellent amenity and strong capital growth.</p>
+    </div>
+
+    <div class="grid-2">
+      <!-- Description -->
+      <div class="suburb-desc">
+        <p>Ambarvale is a residential suburb located approximately 65 kilometres south-west of the Sydney CBD within the Campbelltown City local government area. Developed predominantly through the 1980s and 1990s, the suburb is characterised by comfortable family homes set on generous blocks — typically ranging from 550 m² to over 900 m² — offering the space and lifestyle that continues to attract buyers to the Macarthur region.</p>
+        <p>The suburb sits just 5 kilometres from Campbelltown's thriving CBD and Macarthur Square — one of South Western Sydney's premier shopping and lifestyle precincts. Residents benefit from convenient access to the T8 Airport &amp; South line at Campbelltown Station, connecting the suburb to the Sydney CBD in under 80 minutes by rail.</p>
+        <p>Ambarvale is served by a strong network of schools including Ambarvale High School, Ambarvale Public School, and nearby St Clare's Catholic High School. The suburb's leafy streetscapes, proximity to Macarthur Park, and family-friendly character have consistently underpinned demand from owner-occupiers and investors alike.</p>
+        <p>With continued infrastructure investment across the broader Macarthur and Western Parkland City corridor, Ambarvale remains one of South West Sydney's most accessible and affordable family suburbs — and a compelling proposition for long-term capital growth.</p>
+
+        <div class="amenity-tags" aria-label="Nearby amenities">
+          <span class="tag">🏫 Ambarvale High School</span>
+          <span class="tag">🏥 Campbelltown Hospital</span>
+          <span class="tag">🛍️ Macarthur Square</span>
+          <span class="tag">🚆 Campbelltown Station</span>
+          <span class="tag">🌳 Macarthur Park</span>
+          <span class="tag">⚽ Sporting Grounds</span>
+          <span class="tag">🎭 Campbelltown Arts Centre</span>
+        </div>
+      </div>
+
+      <!-- Suburb facts sidebar -->
+      <div class="facts-card" aria-label="Suburb statistics">
+        <h3>Suburb at a Glance</h3>
+        <div class="fact-row"><span class="fact-key">Suburb</span><span class="fact-val">Ambarvale</span></div>
+        <div class="fact-row"><span class="fact-key">Postcode</span><span class="fact-val">2560</span></div>
+        <div class="fact-row"><span class="fact-key">LGA</span><span class="fact-val">Campbelltown City</span></div>
+        <div class="fact-row"><span class="fact-key">Region</span><span class="fact-val">Macarthur / SW Sydney</span></div>
+        <div class="fact-row"><span class="fact-key">Distance to CBD</span><span class="fact-val">~65 km</span></div>
+        <div class="fact-row"><span class="fact-key">Typical Block Size</span><span class="fact-val">550 – 900 m²</span></div>
+        <div class="fact-row"><span class="fact-key">Dwelling Type</span><span class="fact-val">Predominantly houses</span></div>
+        <div class="fact-row"><span class="fact-key">Nearest Train</span><span class="fact-val">Campbelltown (T8 line)</span></div>
+        <div class="fact-row"><span class="fact-key">10-Year Growth</span><span class="fact-val">+65.3%</span></div>
+        <div class="fact-row"><span class="fact-key">25-Year Growth</span><span class="fact-val">+397%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ QUARTERLY BAND ═══════════════════════ -->
+<div class="quarterly-band" role="complementary" aria-label="Report quarter">
+  <span class="quarterly-band-text">Quarterly Market Update</span>
+  <div class="quarterly-band-divider" aria-hidden="true"></div>
+  <span class="quarterly-pill" id="q-pill">Loading…</span>
+  <div class="quarterly-band-divider" aria-hidden="true"></div>
+  <span class="quarterly-band-text">Source: Pricefinder</span>
+</div>
+
+
+<!-- ══════════════════════════════ AGENT COMMENTARY ═════════════════════ -->
+<section class="section section--grey" id="commentary" aria-labelledby="commentary-heading">
+  <div class="wrap">
+    <div class="grid-2" style="grid-template-columns: 1fr 280px; gap: 48px;">
+
+      <!-- Commentary -->
+      <div>
+        <span class="eyebrow">Tom's Market Summary</span>
+        <h2 id="commentary-heading">Market <span class="accent">Commentary</span></h2>
+        <div style="margin-top: 28px;" class="commentary-card">
+          <p class="commentary-lead" id="summary-lead">–</p>
+          <div class="commentary-body" id="summary-body"></div>
+          <div class="commentary-sign">
+            <strong>Tom Spiljar</strong>
+            Licensed Real Estate Agent · Harcourts The Property People<br>
+            Ambarvale's most trusted real estate opinion
+          </div>
+        </div>
+      </div>
+
+      <!-- Agent card -->
+      <aside class="agent-card" aria-label="Agent contact">
+        <div class="agent-avatar" aria-label="Tom Spiljar">👤</div>
+        <div class="agent-name">Tom Spiljar</div>
+        <div class="agent-title">Licensed Real Estate Agent</div>
+        <div class="agent-office">Harcourts The Property People</div>
+
+        <div class="agent-contact">
+          <div class="agent-contact-row">
+            <div class="agent-contact-icon" aria-hidden="true">📞</div>
+            <div><a href="tel:0412419685">0412 419 685</a></div>
+          </div>
+          <div class="agent-contact-row">
+            <div class="agent-contact-icon" aria-hidden="true">✉️</div>
+            <div><a href="mailto:toms@propertypeople.net.au" style="font-size:12px;">toms@propertypeople.net.au</a></div>
+          </div>
+          <div class="agent-contact-row">
+            <div class="agent-contact-icon" aria-hidden="true">📍</div>
+            <div style="font-size:12px; color: var(--text-muted);">18–22 Broughton St,<br>Campbelltown NSW 2560</div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-blue">Free Appraisal</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ SALES RESULTS ════════════════════════ -->
+<section class="section" id="sales" aria-labelledby="sales-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" id="sales-eyebrow">Sales Results · Loading…</span>
+      <h2 id="sales-heading">Sales <span class="accent">Results</span></h2>
+    </div>
+
+    <!-- 4 stat cards -->
+    <div class="grid-4" style="margin-bottom: 32px;" role="list" aria-label="Sales statistics">
+      <div class="stat-card" role="listitem">
+        <div class="stat-card-label">Properties Sold</div>
+        <div class="stat-card-value" id="sc-sold">–</div>
+        <div class="stat-card-sub" id="sc-period">–</div>
+      </div>
+      <div class="stat-card" role="listitem">
+        <div class="stat-card-label">Median Sale Price</div>
+        <div class="stat-card-value" id="sc-median">–</div>
+        <div class="stat-card-sub" id="sc-period2">–</div>
+      </div>
+      <div class="stat-card navy" role="listitem">
+        <div class="stat-card-label">Days on Market</div>
+        <div class="stat-card-value" id="sc-dom">–</div>
+        <div class="stat-card-sub">Average, current</div>
+      </div>
+      <div class="stat-card navy" role="listitem">
+        <div class="stat-card-label">Annual Growth</div>
+        <div class="stat-card-value" id="sc-growth">–</div>
+        <div class="stat-card-sub" id="sc-growth-period">–</div>
+      </div>
+    </div>
+
+    <!-- Low / High row -->
+    <div class="grid-2" style="margin-bottom: 44px;">
+      <div class="stat-card" role="region" aria-label="Lowest sale price">
+        <div class="stat-card-label">Lowest Sale Price</div>
+        <div class="stat-card-value" id="sc-low">–</div>
+        <div class="stat-card-sub" id="sc-period3">–</div>
+      </div>
+      <div class="stat-card" role="region" aria-label="Highest sale price">
+        <div class="stat-card-label">Highest Sale Price</div>
+        <div class="stat-card-value" id="sc-high">–</div>
+        <div class="stat-card-sub" id="sc-period4">–</div>
+      </div>
+    </div>
+
+    <!-- Historical chart -->
+    <div class="chart-wrap">
+      <div class="chart-header">
+        <div>
+          <div style="font-size:15px; font-weight:700; color:var(--navy);">Number of Sales &amp; Median House Price</div>
+          <div style="font-size:12px; color:var(--text-muted); margin-top:2px;">Ambarvale · 2015 to 2025</div>
+        </div>
+        <div class="chart-legend" aria-hidden="true">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:var(--blue); height:14px; border-radius:3px;"></div>
+            <span>No. of Sales</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:var(--navy); height:3px;"></div>
+            <span>Median Price</span>
+          </div>
+        </div>
+      </div>
+      <canvas id="historyChart" height="90" aria-label="Historical sales chart for Ambarvale 2015-2025" role="img"></canvas>
+      <div class="data-source" id="chart-source">Source: Pricefinder</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ RECENT SALES ═════════════════════════ -->
+<section class="section section--grey" id="recent-sales" aria-labelledby="recent-sales-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" id="rs-eyebrow">Recent Sales · Loading…</span>
+      <h2 id="recent-sales-heading">Recently <span class="accent">Sold</span> Properties</h2>
+      <p>A selection of recent house sales in Ambarvale demonstrating current market activity and price ranges.</p>
+    </div>
+
+    <div class="prop-grid" id="sales-grid" aria-label="Recent property sales">
+      <!-- Rendered by JS -->
+    </div>
+    <div class="data-source" id="rs-source">–</div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ RENTAL RESULTS ═══════════════════════ -->
+<section class="section section--navy" id="rental" aria-labelledby="rental-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" id="rental-eyebrow">Rental Market · Loading…</span>
+      <h2 id="rental-heading">Rental <span class="accent">Results</span></h2>
+      <p>Ambarvale continues to see extremely strong rental demand, with low vacancy putting upward pressure on weekly rents across all property types.</p>
+    </div>
+
+    <div class="grid-2" style="align-items: start;">
+
+      <!-- Rent panel -->
+      <div class="rent-panel" role="region" aria-label="Median weekly rent by bedroom">
+        <h3>Median Weekly Rent</h3>
+        <div class="rent-row">
+          <div class="rent-type">2 Bedroom</div>
+          <div class="rent-amount" id="r-2bed">–</div>
+        </div>
+        <div class="rent-row">
+          <div class="rent-type">3 Bedroom</div>
+          <div class="rent-amount" id="r-3bed">–</div>
+        </div>
+        <div class="rent-row">
+          <div class="rent-type">4 Bedroom</div>
+          <div class="rent-amount" id="r-4bed">–</div>
+        </div>
+        <div class="yield-row" role="list" aria-label="Rental yield and vacancy rate">
+          <div class="yield-box" role="listitem">
+            <div class="yield-val" id="r-yield">–</div>
+            <div class="yield-lbl">Rental Yield</div>
+          </div>
+          <div class="yield-box" role="listitem">
+            <div class="yield-val" id="r-vacancy">–</div>
+            <div class="yield-lbl">Vacancy Rate</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leased table -->
+      <div>
+        <div style="margin-bottom:16px;">
+          <h3 style="color:white; font-size:18px;">Recently Leased</h3>
+          <p style="font-size:13px; margin-top:4px;" id="rental-asAt">–</p>
+        </div>
+        <div class="rental-table-wrap">
+          <div class="table-scroll">
+            <table aria-label="Recently leased properties in Ambarvale">
+              <thead>
+                <tr>
+                  <th>Address</th>
+                  <th>Bed</th>
+                  <th>Bath</th>
+                  <th>Car</th>
+                  <th>Land</th>
+                  <th>Leased</th>
+                </tr>
+              </thead>
+              <tbody id="leases-tbody">
+                <!-- Rendered by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="data-source" id="rental-source" style="color:rgba(255,255,255,0.4);">–</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ CTA / CONTACT ════════════════════════ -->
+<section class="cta-section" id="contact" aria-labelledby="cta-heading">
+  <div class="cta-inner">
+    <div>
+      <span class="eyebrow" style="color:var(--blue);">Free · No Obligation</span>
+      <h2 id="cta-heading" style="color:white;">How Much Is Your<br><span style="color:var(--blue);">Property Worth?</span></h2>
+      <ul class="cta-list" aria-label="Free report includes">
+        <li>A comprehensive Ambarvale market review</li>
+        <li>A specific appraisal on your property</li>
+        <li>An investment property market review</li>
+        <li>Rental market update on your investment property</li>
+      </ul>
+      <div class="cta-btns">
+        <a href="mailto:toms@propertypeople.net.au?subject=Free Appraisal Request — Ambarvale" class="btn btn-blue btn-lg">Request Free Appraisal</a>
+        <a href="tel:0412419685" class="btn btn-white btn-lg">📞 Call Tom</a>
+      </div>
+    </div>
+
+    <div class="cta-contact-card">
+      <div class="cta-name">Tom Spiljar</div>
+      <div class="cta-role">Licensed Real Estate Agent</div>
+      <div class="cta-contact-item">
+        📞 <a href="tel:0412419685">0412 419 685</a>
+      </div>
+      <div class="cta-contact-item">
+        ✉️ <a href="mailto:toms@propertypeople.net.au">toms@propertypeople.net.au</a>
+      </div>
+      <div class="cta-contact-item" style="font-size:12px; text-align:center;">
+        📍 18–22 Broughton St, Campbelltown
+      </div>
+      <a href="https://propertypeople.net.au/sell/appraisal/" class="btn btn-blue" style="margin-top:18px; display:block; text-align:center; width:100%;">
+        Get Free Report
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════ FOOTER ═══════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-name">Harcourts <span>The Property People</span></div>
+        <div class="footer-tagline">Ambarvale's most trusted real estate opinion</div>
+        <div class="footer-addr">
+          Shop 94, 18–22 Broughton Street<br>
+          Campbelltown NSW 2560<br>
+          <a href="tel:+61246287444" style="color:rgba(255,255,255,0.55);">(02) 4628 7444</a><br>
+          <a href="mailto:campbelltown@propertypeople.net.au" style="color:rgba(255,255,255,0.55);">campbelltown@propertypeople.net.au</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Quick Links</div>
+        <a href="https://propertypeople.net.au/sell/">Sell With Us</a>
+        <a href="https://propertypeople.net.au/property-management/">Property Management</a>
+        <a href="https://propertypeople.net.au/search-properties/for-sale/">Properties For Sale</a>
+        <a href="https://propertypeople.net.au/search-properties/for-rent/">Properties For Rent</a>
+        <a href="https://propertypeople.net.au/search-properties/recent-sales/">Recent Sales</a>
+        <a href="https://propertypeople.net.au/blog/">News &amp; Insights</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Suburb Reports</div>
+        <a href="/suburb-reports/ambarvale">Ambarvale</a>
+        <a href="/suburb-reports/campbelltown">Campbelltown</a>
+        <a href="/suburb-reports/glen-alpine">Glen Alpine</a>
+        <a href="/suburb-reports/eagle-vale">Eagle Vale</a>
+        <a href="/suburb-reports/mount-annan">Mount Annan</a>
+        <a href="/suburb-reports/">View All Suburbs</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-disclaimer">
+        © 2026 Harcourts The Property People. All rights reserved. Harcourts International Ltd. Licensed Real Estate Agent.
+        Market data sourced from Pricefinder. Median prices and statistics are indicative only and should not be relied upon
+        without independent verification. This report is prepared for general information purposes only.
+      </div>
+      <div>
+        <a href="https://propertypeople.net.au/privacy-policy" style="color:rgba(255,255,255,0.4);">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     RENDER SCRIPT — Reads from REPORT and HISTORY objects above
+═══════════════════════════════════════════════════════════════ -->
+<script>
+(function () {
+  const R = REPORT;
+  const S = R.sales;
+
+  // ── Helper ──────────────────────────────────────────────────
+  function set(id, val) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = val;
+  }
+
+  // ── Hero & season badge ──────────────────────────────────────
+  document.getElementById('hero-badge').textContent = `${R.season} ${R.year} Market Report`;
+  document.getElementById('hero-period').textContent = R.period;
+  document.getElementById('season-name').textContent = R.season;
+  document.getElementById('season-year').textContent = R.year;
+  document.getElementById('q-pill').textContent = `${R.season} ${R.year}`;
+
+  // ── Stats bar ────────────────────────────────────────────────
+  set('sb-median',        S.median);
+  set('sb-period',        R.periodShort);
+  set('sb-sold',          S.sold);
+  set('sb-period2',       R.periodShort);
+  set('sb-dom',           S.dom + ' days');
+  set('sb-growth',        S.annualGrowth);
+  set('sb-growth-period', S.growthPeriod);
+
+  // ── Sales eyebrow / section ──────────────────────────────────
+  set('sales-eyebrow',   `Sales Results · ${R.periodShort}`);
+  set('sc-sold',         S.sold);
+  set('sc-period',       R.periodShort);
+  set('sc-period2',      R.periodShort);
+  set('sc-median',       S.median);
+  set('sc-dom',          S.dom + ' days');
+  set('sc-growth',       S.annualGrowth);
+  set('sc-growth-period', S.growthPeriod);
+  set('sc-low',          S.low);
+  set('sc-period3',      R.periodShort);
+  set('sc-high',         S.high);
+  set('sc-period4',      R.periodShort);
+  set('chart-source',    'Source: ' + R.dataSource + ' · 2019–2024 values approximate');
+
+  // ── Agent commentary ─────────────────────────────────────────
+  set('summary-lead', R.summaryLead);
+  const bodyEl = document.getElementById('summary-body');
+  R.summaryBody.forEach(function(para) {
+    const p = document.createElement('p');
+    p.textContent = para;
+    bodyEl.appendChild(p);
+  });
+
+  // ── Recent sales grid ────────────────────────────────────────
+  set('rs-eyebrow', `Recent Sales · ${R.periodShort}`);
+  set('rs-source',  'Source: ' + R.dataSource);
+  const salesGrid = document.getElementById('sales-grid');
+  R.recentSales.forEach(function(prop) {
+    const card = document.createElement('article');
+    card.className = 'prop-card';
+    card.setAttribute('aria-label', prop.address + ' — sold for ' + prop.price);
+    card.innerHTML = `
+      <div class="prop-img" aria-hidden="true">
+        🏡
+        <span class="prop-badge sold">Sold</span>
+      </div>
+      <div class="prop-body">
+        <div class="prop-addr">${prop.address}</div>
+        <div class="prop-price">${prop.price}</div>
+        <div class="prop-features">
+          <span class="prop-feat" title="Bedrooms">🛏 ${prop.beds}</span>
+          <span class="prop-feat" title="Bathrooms">🚿 ${prop.baths}</span>
+          <span class="prop-feat" title="Car spaces">🚗 ${prop.cars}</span>
+          ${prop.land ? `<span class="prop-feat" title="Land size">📐 ${prop.land}</span>` : ''}
+        </div>
+      </div>`;
+    salesGrid.appendChild(card);
+  });
+
+  // ── Rental stats ─────────────────────────────────────────────
+  set('rental-eyebrow', `Rental Market · ${R.rental.asAt}`);
+  set('r-2bed',   R.rental.twobed   + ' pw');
+  set('r-3bed',   R.rental.threebed + ' pw');
+  set('r-4bed',   R.rental.fourbed  + ' pw');
+  set('r-yield',  R.rental.rentalYield);
+  set('r-vacancy', R.rental.vacancyRate);
+  set('rental-asAt', 'At ' + R.rental.asAt);
+  set('rental-source', 'Source: ' + R.dataSource);
+
+  // ── Leased table ─────────────────────────────────────────────
+  const tbody = document.getElementById('leases-tbody');
+  R.recentLeases.forEach(function(prop) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="t-addr">${prop.address}</td>
+      <td>${prop.beds}</td>
+      <td>${prop.baths}</td>
+      <td>${prop.cars}</td>
+      <td>${prop.land || '–'}</td>
+      <td class="t-price">${prop.rent}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // ── Historical chart (Chart.js) ──────────────────────────────
+  const labels  = HISTORY.map(function(d){ return d.year; });
+  const volumes = HISTORY.map(function(d){ return d.sales; });
+  const medians = HISTORY.map(function(d){ return d.median; });
+
+  const ctx = document.getElementById('historyChart').getContext('2d');
+  new Chart(ctx, {
+    data: {
+      labels: labels,
+      datasets: [
+        {
+          type:            'bar',
+          label:           'No. of Sales',
+          data:            volumes,
+          backgroundColor: 'rgba(62, 190, 247, 0.70)',
+          borderColor:     'rgba(62, 190, 247, 0.9)',
+          borderWidth:     1,
+          borderRadius:    3,
+          yAxisID:         'ySales',
+          order:           2
+        },
+        {
+          type:         'line',
+          label:        'Median Price',
+          data:         medians,
+          borderColor:  '#001f49',
+          backgroundColor: 'rgba(0, 31, 73, 0.06)',
+          borderWidth:  2.5,
+          pointBackgroundColor: '#001f49',
+          pointRadius:  4,
+          pointHoverRadius: 6,
+          tension:      0.3,
+          fill:         false,
+          yAxisID:      'yPrice',
+          order:        1
+        }
+      ]
+    },
+    options: {
+      responsive:          true,
+      maintainAspectRatio: true,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: function(ctx) {
+              if (ctx.datasetIndex === 0) return ' Sales: ' + ctx.parsed.y;
+              return ' Median: $' + (ctx.parsed.y / 1000).toFixed(0) + 'k';
+            }
+          }
+        }
+      },
+      scales: {
+        x: {
+          grid:   { color: 'rgba(0,0,0,0.05)' },
+          ticks:  { font: { size: 11 }, color: '#656565' }
+        },
+        ySales: {
+          type:     'linear',
+          position: 'left',
+          title:    { display: true, text: 'No. of Sales', font: { size: 11 }, color: '#656565' },
+          grid:     { color: 'rgba(0,0,0,0.05)' },
+          ticks:    { font: { size: 11 }, color: '#656565' },
+          min: 0
+        },
+        yPrice: {
+          type:     'linear',
+          position: 'right',
+          title:    { display: true, text: 'Median Price', font: { size: 11 }, color: '#656565' },
+          grid:     { drawOnChartArea: false },
+          ticks: {
+            font:  { size: 11 },
+            color: '#656565',
+            callback: function(v){ return '$' + (v/1000).toFixed(0) + 'k'; }
+          }
+        }
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
